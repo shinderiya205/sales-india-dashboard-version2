@@ -18,6 +18,8 @@ Median Sales: Middle sales value when all records are arranged in order.
 Minimum Sales: Lowest sales value recorded.
 Maximum Sales: Highest sales value recorded.
 ##5.Dashboard Preview
+https://github.com/shinderiya205/sales-india-dashboard-version2/blob/main/Dashboard1.png
+
 
 
 ##6. Key Findings
