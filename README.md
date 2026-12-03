@@ -19,9 +19,7 @@ Minimum Sales: Lowest sales value recorded.
 Maximum Sales: Highest sales value recorded.
 ##5.Dashboard Preview
 https://github.com/shinderiya205/sales-india-dashboard-version2/blob/main/Dashboard1.png
-
-
-
+https://github.com/shinderiya205/sales-india-dashboard-version2/blob/main/Dashboard2.png
 ##6. Key Findings
 Identified the product categories contributing the highest and lowest sales.
 Compared sales performance across different outlet types and locations.
